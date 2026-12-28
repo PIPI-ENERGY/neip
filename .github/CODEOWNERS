@@ -1,0 +1,14 @@
+# Reviewers are requested automatically. Replace the placeholders with real
+# GitHub usernames or team slugs once the PIPI-ENERGY teams exist.
+# The last matching pattern wins.
+
+*                      @KolaAdetola
+/db/                   @KolaAdetola
+/scripts/              @KolaAdetola
+/.github/              @KolaAdetola
+/vercel.json           @KolaAdetola
+# /src/app/api/        @<backend-developer>
+# /src/app/admin/      @<admin-data-developer>
+# /src/components/     @<frontend-1> @<frontend-2>
+# /src/components/NigeriaMap.tsx @<gis-developer>
+# /tests/              @<qa-devops-developer>
