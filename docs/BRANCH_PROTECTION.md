@@ -4,6 +4,12 @@ These are GitHub settings, not files, so they must be applied by someone with
 admin rights on `PIPI-ENERGY/neip`. Apply them only after the team agrees the
 workflow, and after the first CI run has succeeded once (so the check names exist).
 
+## Public or private repository
+
+On GitHub Free, protected branches and required reviews are available on public repositories but are paid features on
+private ones. PIPI decides which to use (see docs/OWNERSHIP_AND_LICENCE.md). If the repository is private on the free plan,
+the rules below cannot be enforced by GitHub, so the team follows them by agreement and CI still runs on every pull request.
+
 ## `main` (Settings > Branches > Add rule)
 - Require a pull request before merging
   - Required approvals: 1 (raise to 2 once real data is published)
