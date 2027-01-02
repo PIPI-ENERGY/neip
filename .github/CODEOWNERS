@@ -1,14 +1,22 @@
-# Reviewers are requested automatically. Replace the placeholders with real
-# GitHub usernames or team slugs once the PIPI-ENERGY teams exist.
-# The last matching pattern wins.
+# Reviewers are requested automatically. The last matching pattern wins.
+# Teams: neip-developers (all eight developers) and neip-tech-reviewers
+# (Technical Lead, Backend Developer, QA / DevOps / Security Developer).
+# An author cannot approve their own pull request, so every change gets an independent reviewer.
 
-*                      @KolaAdetola
-/db/                   @KolaAdetola
-/scripts/              @KolaAdetola
-/.github/              @KolaAdetola
-/vercel.json           @KolaAdetola
-# /src/app/api/        @<backend-developer>
-# /src/app/admin/      @<admin-data-developer>
-# /src/components/     @<frontend-1> @<frontend-2>
-# /src/components/NigeriaMap.tsx @<gis-developer>
-# /tests/              @<qa-devops-developer>
+# Routine changes: any NEIP developer can review.
+*                              @PIPI-ENERGY/neip-developers
+
+# Sensitive areas: a technical reviewer must approve.
+/db/                           @PIPI-ENERGY/neip-tech-reviewers
+/scripts/                      @PIPI-ENERGY/neip-tech-reviewers
+/.github/                      @PIPI-ENERGY/neip-tech-reviewers
+/next.config.ts                @PIPI-ENERGY/neip-tech-reviewers
+/package.json                  @PIPI-ENERGY/neip-tech-reviewers
+/package-lock.json             @PIPI-ENERGY/neip-tech-reviewers
+/src/lib/auth.ts               @PIPI-ENERGY/neip-tech-reviewers
+/src/lib/users.ts              @PIPI-ENERGY/neip-tech-reviewers
+/src/lib/passwords.ts          @PIPI-ENERGY/neip-tech-reviewers
+/src/lib/roles.ts              @PIPI-ENERGY/neip-tech-reviewers
+/src/app/api/admin/            @PIPI-ENERGY/neip-tech-reviewers
+/docs/ENVIRONMENTS.md          @PIPI-ENERGY/neip-tech-reviewers
+/docs/BRANCH_PROTECTION.md     @PIPI-ENERGY/neip-tech-reviewers
