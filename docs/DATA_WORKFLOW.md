@@ -1,7 +1,7 @@
 NEIP – Data Management and Admin Workflow
 
 Project: Nigeria Energy Intelligence Platform (NEIP)
-Repository: PIPI-ENERGY/neip
+Repository: "PIPI-ENERGY/neip"
 Role: Admin/Data Management Developer
 Document: "docs/DATA_WORKFLOW.md"
 Version: 1.0
@@ -49,8 +49,6 @@ Supported formats:
 
 - CSV (".csv")
 - Excel (".xlsx")
-
-The upload interface should collect the dataset file and provide relevant information about its contents.
 
 Upload requirements:
 
@@ -269,9 +267,9 @@ The implementation should be tested to confirm that:
 
 Required project checks should include:
 
-- "npm run lint"
-- "npm test"
-- "npm run build"
+npm run lint
+npm test
+npm run build
 
 Database tests must use a disposable test database, not a shared development or production database.
 
